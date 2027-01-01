@@ -139,7 +139,7 @@ runs:
         fi
 
     - name: 🔔 Publish deployment worknote
-      uses: agrc/service-now-worknote-action@v1
+      uses: agrc/service-now-worknote-action@v2
       if: ${{ inputs.service_now_system_id != '' && inputs.notify == 'yes'}}
       with:
         repo-token: ${{ inputs.repo_token }}
