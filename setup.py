@@ -45,7 +45,7 @@ setup(
     extras_require={
         "cloud-run": [
             "flask==3.*",
-            "gunicorn>=23,<27",
+            "gunicorn>=23,<28",
         ],
         "tests": [
             "pytest-cov==7.*",
